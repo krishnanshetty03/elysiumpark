@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elysium Calisthenics Park — India's First Calisthenics &amp; Outdoor Fitness Park</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Bebas+Neue&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <div class="navbar-bg-bar" id="navbarBgBar"></div>
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-left">
+        <a href="#" class="nav-logo">
+          <img src="images/elysiumlogo.jpg" alt="Elysium Calisthenics Park" class="nav-logo-img" />
+          <span class="logo-text">Elysium <span class="logo-accent">Calisthenics Park</span></span>
+        </a>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#membership">Membership</a></li>
+          <li><a href="#news">In The News</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-overlay"></div>
+
+    <!-- LEFT: Text content (inside layout for padding) -->
+    <div class="hero-layout">
+      <div class="hero-content">
+        <div class="hero-badge animate-float">
+          <span class="badge-dot"></span>
+          Est. 2018 · Mumbai
+        </div>
+        <h1 class="hero-title">
+          Push Your<br />
+          <span class="accent-text">Limits</span><br />
+          With Us
+        </h1>
+        <p class="hero-subtitle">
+          From beginner to advanced — experience India's first calisthenics
+          and outdoor fitness park designed to help you achieve peak
+          performance and exceed your fitness goals.
+        </p>
+        <div class="hero-actions">
+          <a href="#membership" class="btn btn-primary">Join Now &raquo;</a>
+          <a href="https://www.youtube.com/watch?v=EslAZt8Vs7M" target="_blank" rel="noopener" class="btn btn-ghost">
+            <span class="play-icon"><i class="fa-solid fa-play"></i></span>
+            Watch Video
+          </a>
+        </div>
+
+        <div class="hero-tags">
+          <span class="tag">Personal Training</span>
+          <span class="tag">Strength</span>
+          <span class="tag">Group Classes</span>
+          <span class="tag">Freestyle &amp; Flips</span>
+          <span class="tag">Fat Loss</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Athlete image — absolute, z-index above navbar so head punches through -->
+    <div class="hero-image-col">
+      <!-- USER: Swap src with your own photo when ready -->
+      <img
+        src="images/athlete.png"
+        alt="Elysium Calisthenics Park — Athlete Training"
+        class="hero-athlete-img"
+      />
+      <div class="hero-img-fade"></div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="about section-reveal" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap">
+          <img src="images/park.webp" alt="Elysium Calisthenics Park outdoor training area" style="width:100%;height:100%;object-fit:cover;border-radius:20px;display:block;" />
+          <div class="about-badge-card">
+            <div class="badge-number accent-text">2018</div>
+            <div class="badge-label">Year Founded</div>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="section-eyebrow">Who We Are</p>
+          <h2 class="section-title">Mumbai's <span class="accent-text">Original</span> Calisthenics Destination</h2>
+          <p>
+            Elysium Calisthenics Park is India's first official calisthenics and street
+            workout park, located at Rosario Farm, Malad West, Mumbai. We
+            specialize in bodyweight training — the art of using your own body
+            as resistance to build extraordinary strength, control, and athleticism.
+          </p>
+          <p>
+            Whether you're taking your very first pull-up or working toward an
+            advanced freestyle move, our expert coaches and welcoming community
+            will guide you every step of the way.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="highlight-num accent-text">500+</span>
+              <span class="highlight-label">Trained Athletes</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-num accent-text">8+</span>
+              <span class="highlight-label">Years of Excellence</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-num accent-text">#1</span>
+              <span class="highlight-label">In Mumbai</span>
+            </div>
+          </div>
+          <a href="#membership" class="btn btn-primary">Start Training</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section class="services section-reveal" id="services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">What We Offer</p>
+        <h2 class="section-title">Train Your <span class="accent-text">Body &amp; Mind</span></h2>
+        <p class="section-desc">From first-timers to seasoned athletes — we have a path for everyone.</p>
+      </div>
+      <div class="cards-grid">
+
+        <div class="service-card tilt-card">
+          <div class="card-inner">
+            <div class="card-icon"><i class="fa-solid fa-trophy"></i></div>
+            <h3>Opportunity For Athletes</h3>
+            <p>We serve both experienced and novice athletes with specialized training that meets you exactly where you are — and takes you further than you imagined.</p>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="service-card tilt-card featured-card">
+          <div class="card-inner">
+            <div class="card-icon"><i class="fa-solid fa-dumbbell"></i></div>
+            <h3>Physical Training</h3>
+            <p>Our outdoor fitness club delivers fun and intense routines designed for serious strength building, cardiovascular health, and peak physical performance.</p>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="service-card tilt-card">
+          <div class="card-inner">
+            <div class="card-icon"><i class="fa-solid fa-brain"></i></div>
+            <h3>Mental Training</h3>
+            <p>We take a holistic approach — combining the discipline of physical exercise with mental wellness practices to build athletes who are strong inside and out.</p>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROGRAMS ===================== -->
+  <section class="programs section-reveal" id="membership">
+    <div class="container">
+      <div class="programs-grid">
+        <div class="programs-text">
+          <p class="section-eyebrow">Our Programs</p>
+          <h2 class="section-title">Built for <span class="accent-text">Every Body</span></h2>
+          <p>
+            Our curriculum covers the full spectrum of bodyweight fitness — from
+            absolute beginners to elite freestyle athletes. Every program is
+            coached, structured, and results-driven.
+          </p>
+          <a href="tel:+919833352097" class="btn btn-primary">Get Started Today</a>
+        </div>
+        <div class="programs-list">
+          <div class="program-item">
+            <span class="program-num">01</span>
+            <div class="program-info">
+              <h4>Courses for All Ages</h4>
+              <p>Structured progressions suitable for children, adults, and seniors alike.</p>
+            </div>
+          </div>
+          <div class="program-item">
+            <span class="program-num">02</span>
+            <div class="program-info">
+              <h4>Strength Training Fundamentals</h4>
+              <p>Build a solid foundation with pull-ups, dips, push-ups, and core work.</p>
+            </div>
+          </div>
+          <div class="program-item">
+            <span class="program-num">03</span>
+            <div class="program-info">
+              <h4>Freestyle &amp; Flips</h4>
+              <p>Master dynamic movements, acrobatic elements, and signature street workout skills.</p>
+            </div>
+          </div>
+          <div class="program-item">
+            <span class="program-num">04</span>
+            <div class="program-info">
+              <h4>Muscle Building</h4>
+              <p>Hypertrophy-focused bodyweight programming for size and definition.</p>
+            </div>
+          </div>
+          <div class="program-item">
+            <span class="program-num">05</span>
+            <div class="program-info">
+              <h4>Fat Loss Through Bodyweight</h4>
+              <p>High-intensity outdoor circuits that torch calories and reshape your physique.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== STATS ===================== -->
+  <section class="stats section-reveal">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-num accent-text" data-target="500">0</div>
+          <div class="stat-label">Athletes Trained</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num accent-text">2018</div>
+          <div class="stat-label">Year Established</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num accent-text">#1</div>
+          <div class="stat-label">Calisthenics Park in India</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num accent-text">All</div>
+          <div class="stat-label">Skill Levels Welcome</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section class="testimonials section-reveal" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Student Stories</p>
+        <h2 class="section-title">What Our <span class="accent-text">Athletes</span> Say</h2>
+      </div>
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card">
+          <p>The energy at Elysium is unlike anything else. The coaches push you to your limits while keeping it fun and motivating. Best decision I ever made for my fitness.</p>
+          <div class="testimonial-author">
+            <div>
+              <strong>Rahul M.</strong>
+              <span>Intermediate Athlete</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <p>I started as a complete beginner with zero upper body strength. Within three months I was doing pull-ups. The progressions here are incredibly well-structured.</p>
+          <div class="testimonial-author">
+            <div>
+              <strong>Priya S.</strong>
+              <span>Beginner to Intermediate</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <p>The community here is what keeps me coming back. Supportive, knowledgeable, and genuinely welcoming. Elysium isn't just a gym — it's a family.</p>
+          <div class="testimonial-author">
+            <div>
+              <strong>Arjun K.</strong>
+              <span>Advanced Athlete</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <p>I've trained at many gyms across Mumbai. Nothing compares to the outdoor atmosphere and the level of coaching at Elysium Calisthenics Park. Truly world-class.</p>
+          <div class="testimonial-author">
+            <div>
+              <strong>Sneha T.</strong>
+              <span>Freestyle Practitioner</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+
+  <!-- ===================== IMAGE GALLERY ===================== -->
+  <section class="gallery section-reveal" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Our Park</p>
+        <h2 class="section-title">Inside <span class="accent-text">Elysium</span></h2>
+        <p class="section-desc">A glimpse into the energy, equipment, and community at our parks.</p>
+      </div>
+      <div class="gallery-scroll-track" id="galleryTrack">
+        <div class="gallery-item">
+          <img src="images/image1.jpg" alt="Elysium Calisthenics Park — Training Area" loading="lazy" />
+        </div>
+        <div class="gallery-item">
+          <img src="images/image2.jpg" alt="Elysium Calisthenics Park — Athletes Training" loading="lazy" />
+        </div>
+        <div class="gallery-item">
+          <img src="images/image3.jpg" alt="Elysium Calisthenics Park — Outdoor Fitness" loading="lazy" />
+        </div>
+        <div class="gallery-item">
+          <img src="images/image4.jpg" alt="Elysium Calisthenics Park — Community" loading="lazy" />
+        </div>
+        <div class="gallery-item">
+          <img src="images/image6.png" alt="Elysium Calisthenics Park" loading="lazy" />
+        </div>
+        <div class="gallery-item">
+          <img src="images/image7.png" alt="Elysium Calisthenics Park" loading="lazy" />
+        </div>
+        <div class="gallery-item">
+          <img src="images/image8.png" alt="Elysium Calisthenics Park" loading="lazy" />
+        </div>
+        <div class="gallery-item">
+          <img src="images/image9.png" alt="Elysium Calisthenics Park" loading="lazy" />
+        </div>
+        <div class="gallery-item">
+          <img src="images/image10.png" alt="Elysium Calisthenics Park" loading="lazy" />
+        </div>
+        <div class="gallery-item">
+          <img src="images/image11.png" alt="Elysium Calisthenics Park" loading="lazy" />
+        </div>
+      </div>
+      <div class="gallery-scroll-hint">
+        <span>←</span> Scroll to explore <span>→</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================== BRANCHES ===================== -->
+  <section class="branches section-reveal" id="branches">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Our Locations</p>
+        <h2 class="section-title">Find a Park <span class="accent-text">Near You</span></h2>
+        <p class="section-desc">Three locations across Mumbai — all outdoor, all world-class.</p>
+      </div>
+      <div class="branches-grid">
+
+        <div class="branch-card">
+          <div class="branch-num accent-text">01</div>
+          <div class="branch-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <h3>Elysium Calisthenics Park</h3>
+          <span class="branch-area">Bandra</span>
+          <p class="branch-address">702-88, KC Marg, Nityanand Nagar, General Arunkumar Vaidya Nagar, Bandra West, Mumbai, Maharashtra 400050</p>
+          <a href="https://www.google.com/maps/dir/12.8826863,77.5884611/Elysium+Calisthenics+Park+(Bandra),+702-88,+KC+Marg,+Nityanand+Nagar,+General+Arunkumar+Vaidya+Nagar,+Bandra+West,+Mumbai,+Maharashtra+400050/@15.9632349,72.5684861,1205055m/data=!3m1!1e3!4m9!4m8!1m1!4e1!1m5!1m1!1s0x3be7c969aa906fbb:0xf6e929b1e2c7a3ba!2m2!1d72.8326669!2d19.0510867?entry=ttu&g_ep=EgoyMDI2MDQwMS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="branch-map-link">Get Directions <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="branch-card branch-card--featured">
+          <div class="branch-num accent-text">02</div>
+          <div class="branch-icon"><i class="fa-solid fa-star"></i></div>
+          <h3>Elysium Calisthenics Park</h3>
+          <span class="branch-area">Malad — Mecca of Calisthenics</span>
+          <p class="branch-address">Rosario Farm, Malad, Rathodi, Malad West, Mumbai, Maharashtra 400095</p>
+          <a href="https://www.google.com/maps/dir/12.8826882,77.5884961/Elysium+Calisthenics+Park+-+Mecca+of+Calisthencis,+Rosario+Farm,+Malad,+Rathodi,+Malad+West,+Mumbai,+Maharashtra+400095/@16.0232385,72.5601304,1204694m/data=!3m1!1e3!4m9!4m8!1m1!4e1!1m5!1m1!1s0x3be7b6bd37c51025:0x88605031aee5bced!2m2!1d72.816266!2d19.1957056?entry=ttu&g_ep=EgoyMDI2MDQwMS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="branch-map-link">Get Directions <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="branch-card">
+          <div class="branch-num accent-text">03</div>
+          <div class="branch-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <h3>Elysium Calisthenics Park</h3>
+          <span class="branch-area">Powai</span>
+          <p class="branch-address">Hiranandani Hospital Rd, behind Hiranandani Hospital, Hariom Nagar, Hiranandani Gardens, Ramabai Ambedkar Nagar, Powai, Mumbai, Maharashtra 400076</p>
+          <a href="https://www.google.com/maps?s=web&rlz=1C5BAPC_enIN1172IN1172&lqi=Ch9lbHlzaXVtIHBhcmsgYnJhbmNoZXMgaW4gbXVtYmFpSJLjkfzGvICACFotEAAQARACGAAYARgEIh9lbHlzaXVtIHBhcmsgYnJhbmNoZXMgaW4gbXVtYmFpkgEOZml0bmVzc19jZW50ZXI&vet=12ahUKEwiFhZzD19KTAxXSTWcHHaWfE4oQ1YkKegQIJhAB..i&cs=1&um=1&ie=UTF-8&fb=1&gl=in&sa=X&geocode=KU1ayWFJx-c7MaUXMu-bjxyq&daddr=Hiranandani+Hospital+Rd,+behind+Hiranandani+Hospital,+Hariom+Nagar,+Hiranandani+Gardens,+Ramabai+Ambedkar+Nagar,+Powai,+Mumbai,+Maharashtra+400076" target="_blank" rel="noopener" class="branch-map-link">Get Directions <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== MEDIA / NEWS ===================== -->
+  <section class="news section-reveal" id="news">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Media Coverage</p>
+        <h2 class="section-title">As <span class="accent-text">Seen In</span></h2>
+      </div>
+      <div class="media-logos">
+        <a class="media-logo-item" href="https://www.mid-day.com/amp/sunday-mid-day/article/flipping-on-the-bars-at-indias-first-calisthenics-park-20074164" target="_blank" rel="noopener">
+          <span class="media-name">Mid-Day</span>
+          <p class="media-desc">Featured coverage of Mumbai's calisthenics movement</p>
+        </a>
+        <div class="media-divider"></div>
+        <a class="media-logo-item" href="https://timesofindia.indiatimes.com/life-style/spotlight/mumbai-witnesses-an-all-india-calisthenics-fitness-war/articleshow/72110232.cms" target="_blank" rel="noopener">
+          <span class="media-name">Times of India</span>
+          <p class="media-desc">Spotlight on outdoor bodyweight fitness trends in India</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">
+            <img src="images/elysiumlogo.jpg" alt="Elysium Calisthenics Park" class="nav-logo-img" />
+          <span class="logo-text">Elysium <span class="logo-accent">Calisthenics Park</span></span>
+          </a>
+          <p>India's first calisthenics and outdoor fitness park. Training bodies and minds since 2018.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/elysiumcalipark?igsh=cWJ5bG50a3d5NGhx" target="_blank" rel="noopener" aria-label="Instagram" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.youtube.com/@elysiumcalipark" target="_blank" rel="noopener" aria-label="YouTube" class="social-link"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://www.facebook.com/elysiumcalipark" target="_blank" rel="noopener" aria-label="Facebook" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#membership">Membership</a></li>
+            <li><a href="#news">In The News</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h5>Contact Us</h5>
+          <ul class="footer-contact-list">
+            <li>
+              <i class="fa-solid fa-clock"></i>
+              <div>
+                <span>Morning: 7:00 AM – 10:00 AM</span>
+                <span>Evening: 5:00 PM – 9:00 PM</span>
+              </div>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone"></i>
+              <a href="tel:+919833352097">+91 98333 52097</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope"></i>
+              <a href="mailto:kirsten@elysiumcalipark.com">kirsten@elysiumcalipark.com</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Rosario Farm, Malad West, Mumbai 400095</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Elysium Calisthenics Park. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Call Button -->
+  <a href="tel:+919833352097" class="fab-call" aria-label="Call us">
+    <i class="fa-solid fa-phone"></i>
+  </a>
+
+  <script src="main.js"></script>
+</body>
+</html>
